@@ -12,3 +12,22 @@ O sistema foi desenvolvido integrando **visão computacional e inteligência art
 **Aplicabilidade no agronegócio:**
 
 O projeto atua na automação do monitoramento de cultivos agrícolas, permitindo a detecção rápida e precisa de doenças em plantações por meio de imagens. Isso auxilia produtores na tomada de decisões assertivas, reduções de perdas na lavoura, otimização do uso de defensivos agrícolas e aumento da produtividade através da agricultura de precisão.
+
+# Como Usar
+
+### 1. Pré-requisitos
+* Python instalado na sua máquina.
+* Bibliotecas necessárias instaladas (`tensorflow`, `pillow`, `numpy`, `h5py`).
+
+### 2. Estrutura do Projeto
+Certifique-se de que a pasta do projeto contenha os seguintes arquivos:
+* `main.py` (código principal)
+* `model_unquant` (modelo de inteligência artificial)
+* `labels.txt` (rótulos das categorias)
+* Pasta `img/` (contendo as imagens que deseja classificar)
+
+### 3. Execução
+Abra o terminal na pasta do projeto e execute o comando:
+
+```bash
+python main.py
